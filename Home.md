@@ -8,7 +8,7 @@ Start with installation for a server-side Direct call. Choose Durable Delivery w
 | `@vat-engine/durable` | `0.1.0-alpha.2` |
 | `@vat-engine/durable-postgres` | `0.1.0-alpha.2` |
 
-**npm publication is pending for all three packages.** Install the qualified local archives to get started.
+The Direct SDK is available on npm as [`@vat-engine/sdk@0.1.0`](https://www.npmjs.com/package/@vat-engine/sdk/v/0.1.0). Use the qualified local archives for the optional durable packages.
 
 [Canonical SDK documentation](https://github.com/VAT-Engine/sdk-js/blob/main/README.md)
 
